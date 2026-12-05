@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-highlights.svg" width="100%" alt="B.Tech CSE student at VIT Vellore, Class of 2028 · First Runner-Up at Gemma Bengaluru 2026 · Backend and systems" />
+  <img src="./profile-highlights-gemma.svg" width="100%" alt="B.Tech CSE student at VIT Vellore, Class of 2028 · First Runner-Up at Gemma Bengaluru 2026 · Backend and systems" />
 </p>
 
 I’m a B.Tech CSE student at VIT Vellore, Class of 2028. I’m interested in building APIs, modeling data in PostgreSQL, and testing how applications behave under concurrent requests.
