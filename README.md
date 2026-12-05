@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-highlights.svg" width="100%" alt="B.Tech CSE student at VIT Vellore, Class of 2028 · Third place at Gemma Bengaluru 2026 · Backend and systems" />
+  <img src="./profile-highlights.svg" width="100%" alt="B.Tech CSE student at VIT Vellore, Class of 2028 · First Runner-Up at Gemma Bengaluru 2026 · Backend and systems" />
 </p>
 
 I’m a B.Tech CSE student at VIT Vellore, Class of 2028. I’m interested in building APIs, modeling data in PostgreSQL, and testing how applications behave under concurrent requests.
@@ -42,7 +42,7 @@ Tracks recurring subscriptions and explains ways to reduce spending. I used Post
       <br />
       <strong><a href="https://github.com/Rohanop03/dhandha.com">dhandha.com</a></strong>
       <br />
-      I contributed to the frontend of this small-business compliance tool. Our team placed third at Gemma Bengaluru 2026.
+      I contributed to the frontend of this small-business compliance tool. Our team was First Runner-Up at Gemma Bengaluru 2026.
       <br /><br />
       <code>Team project</code> · <code>Frontend</code>
     </td>
