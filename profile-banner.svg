@@ -1,43 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img" aria-labelledby="title description">
   <title id="title">Rohan Chaudhary</title>
-  <desc id="description">Backend development and systems</desc>
+  <desc id="description">Backend development and systems against a colorful night sky and ringed planet</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#101B2D"/>
-      <stop offset="1" stop-color="#153C43"/>
+    <linearGradient id="sky" x1="0%" y1="80%" x2="100%" y2="15%">
+      <stop stop-color="#080D23"/>
+      <stop offset=".51" stop-color="#17133C"/>
+      <stop offset="1" stop-color="#302059"/>
     </linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M22 0H0V22" fill="none" stroke="#A7E3DE" stroke-opacity=".13"/>
-    </pattern>
-    <linearGradient id="fade">
-      <stop stop-color="#000"/>
-      <stop offset="1" stop-color="#FFF"/>
+    <radialGradient id="violet-cloud">
+      <stop stop-color="#9443E2" stop-opacity=".67"/>
+      <stop offset="1" stop-color="#9443E2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pink-cloud">
+      <stop stop-color="#E958A6" stop-opacity=".40"/>
+      <stop offset="1" stop-color="#E958A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue-cloud">
+      <stop stop-color="#37BCFC" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#37BCFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#66E3FA"/>
+      <stop offset=".50" stop-color="#C593FF"/>
+      <stop offset="1" stop-color="#FFAB9C"/>
     </linearGradient>
-    <mask id="fade-grid">
-      <rect width="960" height="228" fill="url(#fade)"/>
-    </mask>
-    <clipPath id="bounds">
-      <rect width="960" height="228" rx="20"/>
-    </clipPath>
+    <radialGradient id="sphere" cx="30%" cy="21%" r="81%">
+      <stop stop-color="#A4F4FF"/>
+      <stop offset=".30" stop-color="#64AAFF"/>
+      <stop offset=".59" stop-color="#695AE8"/>
+      <stop offset=".82" stop-color="#3E399F"/>
+      <stop offset="1" stop-color="#211649"/>
+    </radialGradient>
+    <linearGradient id="bands" x2="95%" y2="85%">
+      <stop stop-color="#96E5FF"/>
+      <stop offset=".52" stop-color="#C6A3FE"/>
+      <stop offset="1" stop-color="#EC8CCF"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="33%" cy="23%" r="83%">
+      <stop stop-color="#FFF0BE"/>
+      <stop offset=".58" stop-color="#FDA991"/>
+      <stop offset="1" stop-color="#A64D99"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="960" height="296" rx="21"/></clipPath>
+    <clipPath id="planet-shape"><circle cx="753" cy="146" r="81"/></clipPath>
+    <path id="spark" d="M0-8C1.1-2.2 2.2-1.1 8 0 2.2 1.1 1.1 2.2 0 8-1.1 2.2-2.2 1.1-8 0-2.2-1.1-1.1-2.2 0-8Z"/>
   </defs>
-  <g clip-path="url(#bounds)">
-    <rect width="960" height="228" fill="url(#background)"/>
-    <rect x="536" width="424" height="228" fill="url(#grid)" mask="url(#fade-grid)"/>
-    <path d="M0 224H960" stroke="#66D7C4" stroke-width="8"/>
-    <path d="M46 57H88" stroke="#7DE3D0" stroke-width="4" stroke-linecap="round"/>
-    <g fill="none" stroke="#78D6C8" stroke-width="2.5" stroke-opacity=".62">
-      <path d="M705 114H755L805 64H878"/>
-      <path d="M755 114H880"/>
-      <path d="M755 114L805 164H878"/>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="296" fill="url(#sky)"/>
+    <ellipse cx="729" cy="97" rx="394" ry="109" transform="rotate(-13 729 97)" fill="url(#violet-cloud)"/>
+    <ellipse cx="846" cy="85" rx="217" ry="90" transform="rotate(-25 846 85)" fill="url(#pink-cloud)"/>
+    <ellipse cx="830" cy="240" rx="253" ry="85" transform="rotate(-22 830 240)" fill="url(#blue-cloud)"/>
+    <ellipse cx="413" cy="281" rx="271" ry="57" fill="url(#violet-cloud)" opacity=".32"/>
+    <g fill="#E4DBFF">
+      <circle cx="28" cy="31" r="1" opacity="0.6"/>
+      <circle cx="63" cy="34" r="1.4" opacity="0.75"/>
+      <circle cx="120" cy="49" r="1" opacity="0.72"/>
+      <circle cx="173" cy="31" r="1" opacity="0.42"/>
+      <circle cx="222" cy="55" r="1.3" opacity="0.6"/>
+      <circle cx="272" cy="30" r="1" opacity="0.75"/>
+      <circle cx="342" cy="39" r="1.1" opacity="0.3"/>
+      <circle cx="429" cy="55" r="1.1" opacity="0.62"/>
+      <circle cx="488" cy="29" r="1.5" opacity="0.76"/>
+      <circle cx="568" cy="37" r="1" opacity="0.9"/>
+      <circle cx="617" cy="55" r="1.5" opacity="0.65"/>
+      <circle cx="653" cy="28" r="1" opacity="0.82"/>
+      <circle cx="696" cy="54" r="1.3" opacity="0.72"/>
+      <circle cx="742" cy="33" r="1.4" opacity="0.44"/>
+      <circle cx="786" cy="48" r="1" opacity="0.7"/>
+      <circle cx="819" cy="22" r="1.2" opacity="0.8"/>
+      <circle cx="916" cy="38" r="1" opacity="0.88"/>
+      <circle cx="935" cy="66" r="1.2" opacity="0.7"/>
+      <circle cx="912" cy="102" r="1" opacity="0.55"/>
+      <circle cx="943" cy="127" r="1.6" opacity="0.82"/>
+      <circle cx="864" cy="103" r="1" opacity="0.62"/>
+      <circle cx="547" cy="89" r="1" opacity="0.4"/>
+      <circle cx="581" cy="116" r="1.6" opacity="0.69"/>
+      <circle cx="629" cy="101" r="1" opacity="0.76"/>
+      <circle cx="656" cy="129" r="1" opacity="0.7"/>
+      <circle cx="514" cy="190" r="1.2" opacity="0.59"/>
+      <circle cx="558" cy="222" r="1.4" opacity="0.73"/>
+      <circle cx="598" cy="202" r="1" opacity="0.5"/>
+      <circle cx="639" cy="229" r="1.3" opacity="0.86"/>
+      <circle cx="673" cy="251" r="1" opacity="0.66"/>
+      <circle cx="701" cy="227" r="1.3" opacity="0.69"/>
+      <circle cx="720" cy="269" r="1.2" opacity="0.5"/>
+      <circle cx="758" cy="274" r="1.5" opacity="0.84"/>
+      <circle cx="798" cy="270" r="1" opacity="0.62"/>
+      <circle cx="833" cy="231" r="1" opacity="0.83"/>
+      <circle cx="865" cy="249" r="1.4" opacity="0.8"/>
+      <circle cx="916" cy="213" r="1.2" opacity="0.78"/>
+      <circle cx="937" cy="179" r="1" opacity="0.78"/>
+      <circle cx="947" cy="248" r="1.4" opacity="0.63"/>
+      <circle cx="912" cy="277" r="1" opacity="0.68"/>
+      <circle cx="28" cy="239" r="1.2" opacity="0.62"/>
+      <circle cx="63" cy="272" r="1" opacity="0.55"/>
+      <circle cx="126" cy="240" r="1.1" opacity="0.7"/>
+      <circle cx="187" cy="270" r="1.2" opacity="0.75"/>
+      <circle cx="236" cy="238" r="1" opacity="0.57"/>
+      <circle cx="293" cy="266" r="1.3" opacity="0.6"/>
+      <circle cx="352" cy="249" r="1.1" opacity="0.66"/>
+      <circle cx="391" cy="269" r="1.3" opacity="0.46"/>
+      <circle cx="451" cy="228" r="1" opacity="0.53"/>
+      <circle cx="492" cy="260" r="1.2" opacity="0.72"/>
+      <circle cx="557" cy="275" r="1" opacity="0.57"/>
+      <circle cx="613" cy="271" r="1" opacity="0.56"/>
     </g>
-    <g fill="#162E38" stroke="#8AE4D4" stroke-width="2">
-      <circle cx="705" cy="114" r="7"/>
-      <circle cx="878" cy="64" r="7"/>
-      <circle cx="880" cy="114" r="7"/>
-      <circle cx="878" cy="164" r="7"/>
+    <use href="#spark" transform="translate(588 67) scale(.84)" fill="#8CEBFA"/>
+    <use href="#spark" transform="translate(895 112) scale(.92)" fill="#FFE3C2"/>
+    <use href="#spark" transform="translate(677 55) scale(.56)" fill="#E6B7FF"/>
+    <use href="#spark" transform="translate(885 235) scale(.71)" fill="#95EFFF"/>
+    <use href="#spark" transform="translate(634 243) scale(.51)" fill="#F7B0D9"/>
+    <use href="#spark" transform="translate(942 25) scale(.46)" fill="#E2C8FF"/>
+    <ellipse cx="753" cy="146" rx="177" ry="113" fill="none" stroke="#BC9BEA" stroke-opacity=".27" stroke-dasharray="2 8" transform="rotate(-20 753 146)"/>
+    <circle cx="870" cy="61" r="12" fill="url(#moon)"/>
+    <circle cx="867" cy="61" r="2" fill="#9D4E8F" opacity=".28"/>
+    <circle cx="874" cy="65" r="2.8" fill="#AD4D8F" opacity=".22"/>
+    <g transform="rotate(-21 753 146)" fill="none" stroke="url(#spectrum)">
+      <ellipse cx="753" cy="146" rx="147" ry="37" stroke-width="9" opacity=".63"/>
+      <ellipse cx="753" cy="146" rx="157" ry="44" stroke-width="1.3" opacity=".60"/>
+      <ellipse cx="753" cy="146" rx="136" ry="30" stroke-width="1.5" opacity=".50"/>
     </g>
-    <circle cx="755" cy="114" r="8" fill="#8AE4D4"/>
-    <text x="45" y="127" fill="#F4F9FC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Rohan Chaudhary</text>
-    <text x="48" y="169" fill="#99E5D9" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="21" font-weight="600" letter-spacing="2">BACKEND DEVELOPMENT / SYSTEMS</text>
+    <circle cx="753" cy="146" r="81" fill="url(#sphere)" stroke="#D0C2FF" stroke-opacity=".55"/>
+    <g clip-path="url(#planet-shape)" fill="none" stroke="url(#bands)" transform="rotate(-16 753 146)">
+      <path d="M664 115Q709 84 765 112T844 114" stroke-width="8" opacity=".33"/>
+      <path d="M659 134Q704 107 754 132T850 128" stroke-width="3" opacity=".51"/>
+      <path d="M652 153Q697 127 749 147T851 147" stroke-width="13" opacity=".31"/>
+      <path d="M652 180Q711 155 760 175T850 170" stroke-width="6" opacity=".43"/>
+      <path d="M650 199Q699 178 758 193T854 190" stroke-width="2" opacity=".37"/>
+    </g>
+    <g transform="rotate(-21 753 146)" fill="none" stroke="url(#spectrum)">
+      <path d="M606 146a147 37 0 0 0 294 0" stroke-width="9" opacity=".91"/>
+      <path d="M596 146a157 44 0 0 0 314 0" stroke-width="1.3" opacity=".83"/>
+      <path d="M617 146a136 30 0 0 0 272 0" stroke-width="1.5" opacity=".70"/>
+    </g>
+    <circle cx="913" cy="177" r="3" fill="#FFB0A6"/>
+    <circle cx="649" cy="219" r="2.8" fill="#A0EBFA"/>
+    <path d="M58 111H92" stroke="url(#spectrum)" stroke-width="3" stroke-linecap="round"/>
+    <text x="105" y="117" fill="#B4D9FF" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="17" font-weight="600" letter-spacing="2.1">BACKEND DEVELOPMENT / SYSTEMS</text>
+    <text x="54" y="185" fill="#FBF6FF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="62" font-weight="750" letter-spacing="-2">Rohan Chaudhary</text>
+    <rect x="56" y="207" width="138" height="4" rx="2" fill="url(#spectrum)"/>
+    <rect y="293" width="960" height="3" fill="url(#spectrum)"/>
+    <rect x=".5" y=".5" width="959" height="295" rx="20.5" fill="none" stroke="#AF9AEE" stroke-opacity=".38"/>
   </g>
 </svg>
