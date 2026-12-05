@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  <h1><img src="./profile-banner.svg" width="100%" alt="Rohan Chaudhary · Backend Development and Systems"></h1>
+  <p><strong>Computer Science @ VIT Vellore · Class of 2028</strong></p>
+  <p><a href="#featured-projects">Featured Projects</a> · <a href="https://leetcode.com/u/Wrohan03/">LeetCode</a></p>
+</div>
 
-<!--
-**Rohanop03/Rohanop03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m interested in backend engineering, especially designing APIs, modeling data in PostgreSQL, and testing how applications behave under concurrent requests. I practice algorithms in C++.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| :--- | :--- |
+| **[SpendWise AI](https://github.com/Rohanop03/SpendWise-AI)** | Tracks subscriptions and explains ways to reduce recurring costs. Built with Node.js, Express, React, and PostgreSQL, with SQL-powered analytics and a billing ledger that uses row-level locks. |
+| **[Compiler Design Project](https://github.com/Rohanop03/Compiler_Design_Project)** | A Flex and Bison lexical analyzer that reports source positions, recovers from lexical errors, and builds an identifier symbol table. |
+| **[dhandha.com](https://github.com/Rohanop03/dhandha.com)** | A team-built compliance tool for small businesses. I contributed to the frontend. Our team placed third at the Gemma Bengaluru 2026 hackathon. |
+
+## Tools I work with
+
+**Backend:** Node.js, Express, REST APIs, PostgreSQL, MongoDB  
+**Frontend:** React, Tailwind CSS  
+**Languages and tooling:** C++, JavaScript, Git, GitHub Actions, Flex, Bison
