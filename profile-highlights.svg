@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img" aria-labelledby="title">
-  <title id="title">Highlights: VIT Vellore, B.Tech CSE 2028; third place at Gemma Bengaluru 2026; backend and systems</title>
+  <title id="title">Highlights: VIT Vellore, B.Tech CSE 2028; First Runner-Up at Gemma Bengaluru 2026; backend and systems</title>
   <defs>
     <linearGradient id="sky" x2="100%" y2="100%">
       <stop stop-color="#0D142A"/>
@@ -50,12 +50,12 @@
       </g>
       <g font-size="15" font-weight="700" letter-spacing="1.25">
         <text x="91" y="47" fill="#8EEBFA">EDUCATION</text>
-        <text x="412" y="47" fill="#F8B291">HACKATHON</text>
+        <text x="412" y="47" fill="#F8B291">GEMMA BENGALURU 2026</text>
         <text x="735" y="47" fill="#D5BBFF">FOCUS</text>
       </g>
       <g fill="#F8F2FF" font-size="21" font-weight="650">
         <text x="91" y="74">VIT Vellore · CSE ’28</text>
-        <text x="412" y="74">Gemma Bengaluru · 3rd</text>
+        <text x="412" y="74">First Runner-Up</text>
         <text x="735" y="74">Backend &amp; systems</text>
       </g>
     </g>
