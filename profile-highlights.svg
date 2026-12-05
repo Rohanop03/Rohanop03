@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img" aria-labelledby="title">
+  <title id="title">Highlights: VIT Vellore, B.Tech CSE 2028; third place at Gemma Bengaluru 2026; backend and systems</title>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="100%">
+      <stop stop-color="#0D142A"/>
+      <stop offset="1" stop-color="#211A40"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#8555E4" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#8555E4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#8555E4"/>
+      <stop offset="1" stop-color="#CFADF9"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="960" height="112" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="112" fill="url(#sky)"/>
+    <ellipse cx="710" cy="45" rx="461" ry="90" fill="url(#glow)"/>
+    <g fill="#E9E5FF">
+    <circle cx="34" cy="22" r="1" opacity="0.7"/>
+    <circle cx="75" cy="87" r="1.3" opacity="0.3"/>
+    <circle cx="178" cy="12" r="1.2" opacity="0.62"/>
+    <circle cx="222" cy="90" r="1" opacity="0.72"/>
+    <circle cx="295" cy="32" r="1.3" opacity="0.42"/>
+    <circle cx="338" cy="13" r="1" opacity="0.76"/>
+    <circle cx="409" cy="98" r="1.3" opacity="0.62"/>
+    <circle cx="451" cy="25" r="1.1" opacity="0.4"/>
+    <circle cx="530" cy="13" r="1.1" opacity="0.52"/>
+    <circle cx="589" cy="96" r="1.4" opacity="0.55"/>
+    <circle cx="658" cy="15" r="1" opacity="0.72"/>
+    <circle cx="707" cy="100" r="1" opacity="0.6"/>
+    <circle cx="765" cy="17" r="1.4" opacity="0.7"/>
+    <circle cx="839" cy="95" r="1.3" opacity="0.65"/>
+    <circle cx="881" cy="29" r="1.3" opacity="0.8"/>
+    <circle cx="922" cy="76" r="1.2" opacity="0.66"/>
+    <circle cx="932" cy="11" r="1" opacity="0.7"/>
+    </g>
+
+    <g font-family="system-ui, 'Segoe UI', sans-serif">
+      <path d="M321 23v66m322-66v66" stroke="#B0A5EC" stroke-opacity=".28"/>
+      <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="54" cy="56" r="22" stroke="#8EEBFA" stroke-opacity=".5" fill="#112843"/>
+        <path d="m41 52 13-6 13 6-13 6zm5 3v7q8 6 16 0v-7" stroke="#8EEBFA"/>
+        <circle cx="375" cy="56" r="22" stroke="#F8B291" stroke-opacity=".55" fill="#312441"/>
+        <path d="M368 46h14v8a7 7 0 0 1-14 0zm0 3h-5q0 8 7 8m12-8h5q0 8-7 8m-5 4v6m-6 0h12" stroke="#F8B291"/>
+        <circle cx="697" cy="56" r="22" stroke="#C9A8FF" stroke-opacity=".55" fill="#302448"/>
+        <path d="m692 50-6 6 6 6m10-12 6 6-6 6m-6 2 3-16" stroke="#D5BBFF"/>
+      </g>
+      <g font-size="15" font-weight="700" letter-spacing="1.25">
+        <text x="91" y="47" fill="#8EEBFA">EDUCATION</text>
+        <text x="412" y="47" fill="#F8B291">HACKATHON</text>
+        <text x="735" y="47" fill="#D5BBFF">FOCUS</text>
+      </g>
+      <g fill="#F8F2FF" font-size="21" font-weight="650">
+        <text x="91" y="74">VIT Vellore · CSE ’28</text>
+        <text x="412" y="74">Gemma Bengaluru · 3rd</text>
+        <text x="735" y="74">Backend &amp; systems</text>
+      </g>
+    </g>
+    <rect x=".5" y=".5" width="959" height="111" rx="17.5" fill="none" stroke="#CFADF9" stroke-opacity=".38"/>
+  </g>
+</svg>

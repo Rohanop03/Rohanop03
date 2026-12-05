@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" role="img" aria-labelledby="title">
+  <title id="title">dhandha.com illustration of a small shop and a compliance checklist</title>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="100%">
+      <stop stop-color="#20152D"/>
+      <stop offset="1" stop-color="#3C2342"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#C66B86" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#C66B86" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#C66B86"/>
+      <stop offset="1" stop-color="#FFD0A4"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="460" height="150" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="460" height="150" fill="url(#sky)"/>
+    <ellipse cx="340" cy="60" rx="221" ry="120" fill="url(#glow)"/>
+    <g fill="#E9E5FF">
+    <circle cx="16" cy="30" r="1" opacity="0.7"/>
+    <circle cx="36" cy="117" r="1.3" opacity="0.3"/>
+    <circle cx="85" cy="16" r="1.2" opacity="0.62"/>
+    <circle cx="106" cy="121" r="1" opacity="0.72"/>
+    <circle cx="141" cy="43" r="1.3" opacity="0.42"/>
+    <circle cx="162" cy="17" r="1" opacity="0.76"/>
+    <circle cx="196" cy="132" r="1.3" opacity="0.62"/>
+    <circle cx="216" cy="33" r="1.1" opacity="0.4"/>
+    <circle cx="254" cy="17" r="1.1" opacity="0.52"/>
+    <circle cx="282" cy="128" r="1.4" opacity="0.55"/>
+    <circle cx="315" cy="20" r="1" opacity="0.72"/>
+    <circle cx="339" cy="135" r="1" opacity="0.6"/>
+    <circle cx="367" cy="22" r="1.4" opacity="0.7"/>
+    <circle cx="402" cy="127" r="1.3" opacity="0.65"/>
+    <circle cx="422" cy="39" r="1.3" opacity="0.8"/>
+    <circle cx="442" cy="102" r="1.2" opacity="0.66"/>
+    <circle cx="447" cy="15" r="1" opacity="0.7"/>
+    </g>
+
+    <g fill="none" stroke="#FFD1A3" stroke-opacity=".25" transform="rotate(-14 229 75)">
+      <ellipse cx="229" cy="75" rx="183" ry="49"/>
+      <ellipse cx="229" cy="75" rx="204" ry="62" stroke-dasharray="2 7"/>
+    </g>
+    <circle cx="123" cy="75" r="47" fill="#32213D" stroke="#FBBAA4" stroke-opacity=".57"/>
+    <g fill="none" stroke="#FFC4AA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+      <path d="M103 75v28h40V75m-46-4 7-15h38l7 15c-2 8-11 8-14 1-3 7-11 7-13 0-3 7-11 7-14 0-3 7-10 7-11-1z"/>
+      <path d="M113 103V87h11v16m8-16h6v8h-6z"/>
+      <path d="M170 75h81" stroke-opacity=".66" stroke-dasharray="3 6"/>
+    </g>
+    <circle cx="214" cy="75" r="4" fill="#FFBCAC"/>
+    <rect x="251" y="32" width="107" height="89" rx="11" fill="#32213B" stroke="#F8C1A9" stroke-opacity=".68"/>
+    <g fill="none" stroke="#FFE2C0" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m266 54 3 3 6-6m-9 24 3 3 6-6m-9 24 3 3 6-6"/>
+      <path d="M286 54h54m-54 21h45m-45 21h51" stroke-opacity=".62"/>
+    </g>
+    <rect x=".5" y=".5" width="459" height="149" rx="17.5" fill="none" stroke="#FFD0A4" stroke-opacity=".38"/>
+  </g>
+</svg>
